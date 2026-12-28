@@ -1,0 +1,23 @@
+# Quantum Machine Learning Course - IBM Quantum Learning
+# https://quantum.cloud.ibm.com/learning/en/courses/quantum-machine-learning
+
+# Core Qiskit packages
+qiskit
+qiskit-ibm-runtime
+qiskit-machine-learning
+qiskit-aer
+
+# Scientific computing
+numpy
+scipy
+scikit-learn
+matplotlib
+
+# Jupyter environment
+jupyter
+notebook
+ipykernel
+ipywidgets
+
+# Extras for circuit visualization
+pylatexenc
